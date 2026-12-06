@@ -22,8 +22,8 @@ finish-args:
   - --filesystem=xdg-documents
   # "Show invoice in file manager" calls org.freedesktop.FileManager1.ShowItems.
   - --talk-name=org.freedesktop.FileManager1
-  # Desktop notifications of the native host.
-  - --talk-name=org.freedesktop.Notifications
+  # Desktop notifications use org.freedesktop.portal.Notification, which
+  # needs no permission.
 
 modules:
   - name: billance
@@ -42,14 +42,14 @@ modules:
     sources:
       - type: archive
         url: https://billance.de/downloads/flatpak/2026.3.0/Billance-2026.3.0-linux-x86_64-flatpak.tar.gz
-        sha256: b0dca34b15a05ed87caaae13807e9c481fd34d0c01af0e8b8c7fb4e862185d3b
+        sha256: 64f9d218ef19937996470e169730ba9be52d54b0b331dda0437d26d692d56f2e
         dest: app
         strip-components: 0
         only-arches:
           - x86_64
       - type: archive
         url: https://billance.de/downloads/flatpak/2026.3.0/Billance-2026.3.0-linux-aarch64-flatpak.tar.gz
-        sha256: f87a65e7053f1157213d68a6a49f06646f79ff4f5959e8129c09a663e2cb632e
+        sha256: bd310848edefb8b9affd2117e789869fb13a7ac910cc098f44503cb7cdcd2517
         dest: app
         strip-components: 0
         only-arches:
