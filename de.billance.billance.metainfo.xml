@@ -59,39 +59,37 @@
     <keyword xml:lang="de">Kleinunternehmer</keyword>
   </keywords>
   <description>
-    <p>Billance is the professional B2B e-invoicing software for creating, converting, validating, and managing electronic invoices with ease. Designed for businesses, entrepreneurs, freelancers, self-employed professionals, and SMEs, Billance helps you comply with mandatory e-invoicing regulations while streamlining your invoicing workflow.</p>
-    <p xml:lang="de">Bequem, sicher und gesetzeskonform: Billance ist deine professionelle B2B-Software zur Erstellung, Konvertierung und Validierung von E-Rechnungen. Entwickelt für Unternehmer, Selbstständige, Freiberufler und KMUs, um die gesetzliche E-Rechnungs-Pflicht mühelos zu erfüllen.</p>
-    <p>Creating compliant e-invoices has never been easier. Generate invoices in the ZUGFeRD format (hybrid PDF with embedded XML) or as pure XRechnung XML files in just a few clicks, without the complexity or cost of traditional ERP systems.</p>
-    <p xml:lang="de">E-Rechnungen schreiben war noch nie so einfach. Mit Billance erstellst du im Handumdrehen konforme Rechnungen im ZUGFeRD-Format (hybrides PDF mit eingebettetem XML) oder als reine XRechnung (XML-Standard), ohne teure ERP-Systeme.</p>
-    <p>Key features:</p>
-    <p xml:lang="de">Highlight-Funktionen:</p>
+    <p>Billance lets you create, convert, validate and manage e-invoices. Your invoices follow the European standard EN 16931, either as ZUGFeRD (PDF with embedded XML) or as pure XRechnung, without the effort of an ERP system.</p>
+    <p xml:lang="de">Mit Billance erstellst, konvertierst, prüfst und verwaltest du E-Rechnungen. Deine Rechnungen entstehen nach dem europäischen Standard EN 16931, als ZUGFeRD (PDF mit eingebettetem XML) oder als reine XRechnung, ganz ohne den Aufwand eines ERP-Systems.</p>
+    <p>Highlights:</p>
+    <p xml:lang="de">Highlights:</p>
     <ul>
-      <li><em>Compliant e-invoice creation:</em> Create electronic invoices that meet the European EN 16931 standard, including ZUGFeRD and XRechnung formats.</li>
-      <li xml:lang="de"><em>Gesetzeskonforme E-Rechnungen:</em> Erstelle normgerechte Dokumente nach dem europäischen Standard EN 16931 (ZUGFeRD und XRechnung).</li>
-      <li><em>Offers, payment reminders, and more:</em> Create offers, payment reminders (dunning notices), credit notes, cancellation invoices, and recurring invoices alongside regular invoices — with guided workflows.</li>
-      <li xml:lang="de"><em>Angebote, Mahnungen und mehr:</em> Erstelle neben Rechnungen auch Angebote, Mahnungen, Gutschriften, Stornos und wiederkehrende Rechnungen – mit geführten Workflows.</li>
-      <li><em>AI-powered invoice converter (Billance AI):</em> Automatically convert traditional PDF invoices and invoice images (PNG, JPG) into structured electronic invoices using advanced artificial intelligence. A local template-based converter is also available.</li>
-      <li xml:lang="de"><em>Intelligenter KI-Konverter (Billance AI):</em> Wandle klassische PDF-Rechnungen oder Bilder (PNG/JPG) vollautomatisch per künstlicher Intelligenz in strukturierte E-Rechnungen um. Alternativ steht ein lokaler, vorlagenbasierter Konverter zur Verfügung.</li>
-      <li><em>Professional e-invoice validator:</em> Validate incoming and outgoing XML and PDF invoices within seconds to ensure compliance with e-invoicing standards and legal requirements.</li>
-      <li xml:lang="de"><em>Zuverlässiger E-Rechnungs-Validator:</em> Prüfe eingehende und ausgehende XML- und PDF-Dateien in Sekunden auf Konformität.</li>
-      <li><em>DATEV export:</em> Export individual or multiple documents as DATEV-compliant accounting data for your tax advisor or bookkeeping.</li>
-      <li xml:lang="de"><em>DATEV-Export:</em> Exportiere einzelne oder mehrere Dokumente als DATEV-konforme Buchungsdaten für Steuerberater und Buchhaltung.</li>
-      <li><em>Advanced invoice design editor:</em> Customize your invoice layout with your company logo, signatures, QR codes, colors, and professional templates.</li>
-      <li xml:lang="de"><em>Professioneller Design-Editor:</em> Passe das Layout deiner Rechnungen individuell an, füge Logo, Unterschriften oder QR-Codes hinzu und wähle aus modernen Designvorlagen.</li>
-      <li><em>Document management system (DMS):</em> Organize invoices in custom folders and attach unlimited PDF files and images as supporting documents.</li>
-      <li xml:lang="de"><em>Strukturierte Dokumentenverwaltung (DMS):</em> Organisiere deine Rechnungen in eigenen Ordnern und füge beliebig viele PDF- und Bildanhänge als Begleitdokumente hinzu.</li>
-      <li><em>Customer and product management:</em> Maintain a centralized database of customers, contacts, products, categories, and units of measure.</li>
-      <li xml:lang="de"><em>Kunden- und Produktkatalog:</em> Verwalte Empfänger, interne Kontakte und Produkte inklusive Kategorien und Maßeinheiten an einem zentralen Ort.</li>
-      <li><em>Secure cloud sync and backup:</em> Synchronize your data securely across devices using your own cloud storage, including Google Drive, OneDrive, Dropbox, and WebDAV.</li>
-      <li xml:lang="de"><em>Flexibler Cloud-Sync und Backups:</em> Synchronisiere deine Daten verschlüsselt über deine eigene Cloud (Google Drive, OneDrive, Dropbox oder WebDAV) zwischen all deinen Geräten.</li>
-      <li><em>Privacy-focused local storage:</em> Your financial data remains under your control. Billance works locally by default and stores sensitive information securely and encrypted on your device.</li>
-      <li xml:lang="de"><em>Lokaler Datenschutz:</em> Deine sensiblen Finanzdaten gehören dir. Billance arbeitet standardmäßig lokal und speichert deine Daten verschlüsselt auf deinem Gerät.</li>
+      <li><em>All document types:</em> Invoices, quotes, order confirmations, delivery notes, payment reminders, credit notes, cancellations and recurring invoices.</li>
+      <li xml:lang="de"><em>Alle Dokumenttypen:</em> Rechnungen, Angebote, Auftragsbestätigungen, Lieferscheine, Mahnungen, Gutschriften, Stornos und wiederkehrende Rechnungen.</li>
+      <li><em>Billance AI:</em> Turn PDF and image invoices into e-invoices automatically. A local, template-based converter is also available.</li>
+      <li xml:lang="de"><em>Billance AI:</em> Wandle PDF- und Bildrechnungen automatisch in E-Rechnungen um. Alternativ gibt es einen lokalen, vorlagenbasierten Konverter.</li>
+      <li><em>Validator:</em> Check incoming and outgoing XML and PDF invoices for compliance in seconds.</li>
+      <li xml:lang="de"><em>Validator:</em> Prüfe eingehende und ausgehende XML- und PDF-Rechnungen in Sekunden auf Konformität.</li>
+      <li><em>Design editor:</em> Design your invoices with your logo, fonts, colours, signature and QR code.</li>
+      <li xml:lang="de"><em>Design-Editor:</em> Gestalte deine Rechnungen mit Logo, Schriften, Farben, Unterschrift und QR-Code.</li>
+      <li><em>Time management:</em> Track working hours in the weekly calendar for projects and clients and bill them as an invoice.</li>
+      <li xml:lang="de"><em>Zeitverwaltung:</em> Erfasse Arbeitszeiten im Wochenkalender zu Projekten und Kunden und rechne sie direkt als Rechnung ab.</li>
+      <li><em>Receipts and analytics:</em> Capture receipts and expenses, analyse income, expenses and VAT, and export your bookings to DATEV.</li>
+      <li xml:lang="de"><em>Belege und Auswertungen:</em> Erfasse Belege und Ausgaben, werte Einnahmen, Ausgaben und Umsatzsteuer aus und exportiere deine Buchungen für DATEV.</li>
+      <li><em>Workspaces:</em> Work with your team in a shared workspace, with roles and permissions.</li>
+      <li xml:lang="de"><em>Workspaces:</em> Arbeite mit deinem Team in einem gemeinsamen Workspace, mit Rollen und Rechten.</li>
+      <li><em>Sync and backups:</em> Sync your data encrypted through Billance Cloud or your own cloud (Google Drive, OneDrive, Dropbox, WebDAV), also with the Billance apps for iPhone, iPad and Android.</li>
+      <li xml:lang="de"><em>Sync und Backups:</em> Synchronisiere deine Daten verschlüsselt über die Billance Cloud oder deine eigene Cloud (Google Drive, OneDrive, Dropbox, WebDAV), auch mit den Billance-Apps für iPhone, iPad und Android.</li>
+      <li><em>Local and private:</em> Billance works locally by default and stores your data encrypted on your device.</li>
+      <li xml:lang="de"><em>Lokal und privat:</em> Billance arbeitet standardmäßig lokal und speichert deine Daten verschlüsselt auf deinem Gerät.</li>
     </ul>
-    <p>Premium upgrade (in-app purchase): Use the free version for essential e-invoicing needs. Upgrade to Billance Premium to unlock unlimited company profiles, unlimited e-invoices, offers, payment reminders, credit notes, cancellations, recurring invoices, the DATEV export, customer and product management, the AI invoice converter, unlimited invoice validations, and automatic cloud synchronization.</p>
-    <p xml:lang="de">Premium-Upgrade (In-App-Kauf): Nutze die kostenfreie Basisversion für grundlegende Anforderungen. Schalte Billance Premium frei, um unbegrenzte Firmenprofile und E-Rechnungen zu erstellen, Angebote, Mahnungen, Gutschriften, Stornos und wiederkehrende Rechnungen anzulegen, den DATEV-Export und den KI-Konverter zu nutzen, Kunden und Produkte zu verwalten, unlimitierte Validierungen durchzuführen und den automatischen Cloud-Sync zu aktivieren.</p>
+    <p>The free version covers the basics: validate any number of e-invoices and create one new e-invoice every 30 days, more with credits. Billance Premium (in-app purchase) unlocks unlimited e-invoices and company profiles, all document types, receipts, analytics, the DATEV export, cloud sync and your own workspaces.</p>
+    <p xml:lang="de">Die kostenlose Version deckt die Grundlagen ab: Du prüfst beliebig viele E-Rechnungen und erstellst alle 30 Tage eine neue E-Rechnung, weitere mit Credits. Billance Premium (In-App-Kauf) schaltet unbegrenzt viele E-Rechnungen und Firmenprofile, alle Dokumenttypen, Belege, Auswertungen, den DATEV-Export, den Cloud-Sync und eigene Workspaces frei.</p>
   </description>
   <!--
-    Screenshot language strategy:
+    Screenshots: only the application window (1000x700 logical pixels, taken
+    at 2x) with rounded corners and shadow.
+    Language strategy:
     - The default (untagged) <image type="source"> is the GERMAN screenshot.
       The Flathub *website* only ever serves this default image (it does not
       switch screenshot images by UI language), so German users see German
@@ -104,58 +102,40 @@
   -->
   <screenshots>
     <screenshot type="default">
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/1_startseite_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/1_startseite_en_deep.png</image>
-      <caption>Home dashboard with income, payouts, open amounts, and quick actions</caption>
-      <caption xml:lang="de">Startseite mit Einnahmen, Auszahlungen, offenen Beträgen und Schnellaktionen</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/01_startseite_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/01_startseite_en.png</image>
+      <caption>Income, expenses and net result on the home page</caption>
+      <caption xml:lang="de">Einnahmen, Ausgaben und Ergebnis auf der Startseite</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/2_dokumente_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/2_dokumente_en_deep.png</image>
-      <caption>Create compliant e-invoices in a guided editor with reusable master data and templates</caption>
-      <caption xml:lang="de">Konforme E-Rechnungen geführt mit Stammdaten und Vorlagen erstellen</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/02_e-rechnung_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/02_e-rechnung_en.png</image>
+      <caption>Create e-invoices with customer and invoice details</caption>
+      <caption xml:lang="de">E-Rechnungen mit Kunden- und Rechnungsdaten erstellen</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/3_konverter_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/3_konverter_en_deep.png</image>
-      <caption>Convert existing PDF, image, and Office invoices into compliant e-invoices with Billance AI</caption>
-      <caption xml:lang="de">Bestehende PDF-, Bild- und Office-Rechnungen mit Billance AI in konforme E-Rechnungen umwandeln</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/03_konverter_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/03_konverter_en.png</image>
+      <caption>Turn PDF invoices into e-invoices with Billance AI</caption>
+      <caption xml:lang="de">PDF-Rechnungen mit Billance AI in E-Rechnungen umwandeln</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/4_validierung_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/4_validierung_en_deep.png</image>
-      <caption>Validate incoming and outgoing invoices for syntax errors and legal compliance</caption>
-      <caption xml:lang="de">Eingehende und ausgehende Rechnungen auf Syntaxfehler und Konformität prüfen</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/04_design_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/04_design_en.png</image>
+      <caption>Design invoices freely and move elements around</caption>
+      <caption xml:lang="de">Rechnungen frei gestalten und Elemente verschieben</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/5_einnahmen_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/5_einnahmen_en_deep.png</image>
-      <caption>Track invoices, quotes, reminders, and credit notes by status, due date, and outstanding amount</caption>
-      <caption xml:lang="de">Rechnungen, Angebote, Mahnungen und Gutschriften nach Status, Fälligkeit und offenem Betrag verfolgen</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/05_kalender_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/05_kalender_en.png</image>
+      <caption>Track working hours in the weekly calendar</caption>
+      <caption xml:lang="de">Arbeitszeiten im Wochenkalender erfassen</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/6_designer_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/6_designer_en_deep.png</image>
-      <caption>Customize invoice layouts with modern templates in the design editor</caption>
-      <caption xml:lang="de">Rechnungslayouts mit modernen Vorlagen im Design-Editor anpassen</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/7_ausgaben_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/7_ausgaben_en_deep.png</image>
-      <caption>Capture receipts, organize recurring expenses, and analyze costs by period</caption>
-      <caption xml:lang="de">Belege erfassen, wiederkehrende Ausgaben organisieren und Kosten nach Zeitraum auswerten</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/8_auswertung_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/8_auswertung_en_deep.png</image>
-      <caption>Analyze income, expenses, outstanding invoices, and customer payment behavior</caption>
-      <caption xml:lang="de">Einnahmen, Ausgaben, offene Rechnungen und das Zahlungsverhalten von Kunden auswerten</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/9_stammdaten_de_deep.png</image>
-      <image type="source" xml:lang="en" width="3840" height="2160">https://billance.de/downloads/flatpak/2026.2.2/9_stammdaten_en_deep.png</image>
-      <caption>Maintain customers, suppliers, products, tax rules, payment methods, and company profiles</caption>
-      <caption xml:lang="de">Kunden, Lieferanten, Produkte, Steuerregeln, Zahlungsarten und Firmenprofile zentral pflegen</caption>
+      <image type="source" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/06_validierung_de.png</image>
+      <image type="source" xml:lang="en" width="2200" height="1600">https://billance.de/downloads/flatpak/2026.3.0/06_validierung_en.png</image>
+      <caption>Check e-invoices for compliance</caption>
+      <caption xml:lang="de">E-Rechnungen auf Konformität prüfen</caption>
     </screenshot>
   </screenshots>
   <!--
@@ -173,6 +153,32 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2026.3.0" date="2026-12-05">
+      <description>
+        <p>Highlights:</p>
+        <p xml:lang="de">Highlights:</p>
+        <ul>
+          <li>Billance Cloud for sync and backups</li>
+          <li xml:lang="de">Billance Cloud für Sync und Backups</li>
+          <li>Workspaces for working together as a team</li>
+          <li xml:lang="de">Workspaces für die Zusammenarbeit im Team</li>
+          <li>Time management with timer, service reports and billing</li>
+          <li xml:lang="de">Zeitverwaltung mit Timer, Leistungsnachweisen und Abrechnung</li>
+          <li>Interim invoices directly from quotes and order confirmations</li>
+          <li xml:lang="de">Abschlagsrechnungen direkt aus Angeboten und Auftragsbestätigungen</li>
+          <li>New bank reconciliation for invoices and receipts</li>
+          <li xml:lang="de">Neuer Bankabgleich für Rechnungen und Belege</li>
+        </ul>
+        <p>Further improvements:</p>
+        <p xml:lang="de">Weitere Verbesserungen:</p>
+        <ul>
+          <li>Enhanced Billance AI converter for turning PDFs into e-invoices</li>
+          <li xml:lang="de">Erweiterter Billance-AI-Konverter für PDF-zu-E-Rechnung</li>
+          <li>Bug fixes</li>
+          <li xml:lang="de">Fehlerbehebungen</li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.2.5" date="2026-10-31">
       <description>
         <ul>

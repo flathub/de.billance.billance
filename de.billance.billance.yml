@@ -1,9 +1,13 @@
+# Flathub manifest of the native (Tauri) application. It replaces the Electron
+# manifest of the same application id, so an existing installation is updated
+# in place and keeps its data under ~/.var/app/de.billance.billance.
+#
+# The archive is the payload written by scripts/flatpak-payload.mjs. The
+# runtime provides WebKitGTK 4.1; nothing of Electron's base app is used.
 app-id: de.billance.billance
-runtime: org.freedesktop.Platform
-runtime-version: '25.08'
-sdk: org.freedesktop.Sdk
-base: org.electronjs.Electron2.BaseApp
-base-version: '25.08'
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
 command: billance
 separate-locales: false
 
@@ -13,39 +17,39 @@ finish-args:
   - --socket=wayland
   - --socket=fallback-x11
   - --share=network
-  - --env=ELECTRON_TRASH=gio
   # Invoices are written to the user's Documents folder so they stay visible on
   # the host and can be opened/revealed in the file manager.
   - --filesystem=xdg-documents
-  # "Show invoice in file manager": shell.showItemInFolder() calls
-  # org.freedesktop.FileManager1.ShowItems on the session bus.
+  # "Show invoice in file manager" calls org.freedesktop.FileManager1.ShowItems.
   - --talk-name=org.freedesktop.FileManager1
+  # Desktop notifications use org.freedesktop.portal.Notification, which
+  # needs no permission.
 
 modules:
   - name: billance
     buildsystem: simple
     build-commands:
-      - mkdir -p /app/main
-      - cp -a app/. /app/main
-      - patch-electron-desktop-filename /app/main/resources/app.asar --desktop-filename de.billance.billance.desktop
+      - mkdir -p /app/lib/billance
+      - cp -a app/Billance app/native-core /app/lib/billance/
       - install -Dm755 billance-wrapper.sh /app/bin/billance
       - install -Dm644 app/de.billance.billance.desktop /app/share/applications/de.billance.billance.desktop
-      # The metainfo is installed from a standalone repo file (not the tarball
-      # copy) so description updates don't require re-publishing the tarballs.
+      # Installed from the repository file, not the archive copy, so description
+      # updates do not require publishing new archives.
       - install -Dm644 de.billance.billance.metainfo.xml /app/share/metainfo/de.billance.billance.metainfo.xml
       - install -Dm644 app/de.billance.billance.svg /app/share/icons/hicolor/scalable/apps/de.billance.billance.svg
       - install -Dm644 app/LICENSE.proprietary.txt /app/share/licenses/de.billance.billance/LICENSE.proprietary.txt
+      - cp -a app/licenses /app/share/licenses/de.billance.billance/third-party
     sources:
       - type: archive
-        url: https://billance.de/downloads/flatpak/2026.2.5/Billance-2026.2.5-linux-x86_64-flatpak-extra-data.tar.gz
-        sha256: 691aa6e8a36e046dbe3c71390f6332c5aa582c899089e5fb76216c5d9efd6ebc
+        url: https://billance.de/downloads/flatpak/2026.3.0/Billance-2026.3.0-linux-x86_64-flatpak.tar.gz
+        sha256: 64f9d218ef19937996470e169730ba9be52d54b0b331dda0437d26d692d56f2e
         dest: app
         strip-components: 0
         only-arches:
           - x86_64
       - type: archive
-        url: https://billance.de/downloads/flatpak/2026.2.5/Billance-2026.2.5-linux-aarch64-flatpak-extra-data.tar.gz
-        sha256: 61369960877c88e829376311c58d98bd322c65781731907c24f0e5266d4620bb
+        url: https://billance.de/downloads/flatpak/2026.3.0/Billance-2026.3.0-linux-aarch64-flatpak.tar.gz
+        sha256: bd310848edefb8b9affd2117e789869fb13a7ac910cc098f44503cb7cdcd2517
         dest: app
         strip-components: 0
         only-arches:
