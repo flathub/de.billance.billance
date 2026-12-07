@@ -16,6 +16,8 @@ finish-args:
   - --device=dri
   - --socket=wayland
   - --socket=fallback-x11
+  # Tutorial videos play their narration through PulseAudio (PipeWire via pipewire-pulse).
+  - --socket=pulseaudio
   - --share=network
   # Invoices are written to the user's Documents folder so they stay visible on
   # the host and can be opened/revealed in the file manager.
