@@ -153,6 +153,22 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2026.3.1" date="2026-12-08">
+      <description>
+        <p>Highlights:</p>
+        <p xml:lang="de">Highlights:</p>
+        <ul>
+          <li>Early payment discounts in multiple tiers for invoices and receipts</li>
+          <li xml:lang="de">Skonto in mehreren Stufen für Rechnungen und Belege</li>
+        </ul>
+        <p>Further improvements:</p>
+        <p xml:lang="de">Weitere Verbesserungen:</p>
+        <ul>
+          <li>Bug fixes</li>
+          <li xml:lang="de">Fehlerbehebungen</li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.3.0" date="2026-12-05">
       <description>
         <p>Highlights:</p>
