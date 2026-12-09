@@ -153,6 +153,14 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2026.3.2" date="2026-12-09">
+      <description>
+        <ul>
+          <li>Bug fixes</li>
+          <li xml:lang="de">Fehlerbehebungen</li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.3.1" date="2026-12-08">
       <description>
         <p>Highlights:</p>
