@@ -44,14 +44,14 @@ modules:
     sources:
       - type: archive
         url: https://billance.de/downloads/flatpak/2026.3.3/Billance-2026.3.3-linux-x86_64-flatpak.tar.gz
-        sha256: c8957901009eb698c0e90690efab9d6689cc52d5240ecc75865b33e6bb72c50e
+        sha256: a83f1f53901969308e8675cbad72ba263324c11bb199aec1f74a37b31123262f
         dest: app
         strip-components: 0
         only-arches:
           - x86_64
       - type: archive
         url: https://billance.de/downloads/flatpak/2026.3.3/Billance-2026.3.3-linux-aarch64-flatpak.tar.gz
-        sha256: e794a467ac7f2862fdee851078c244cdc0ac6b46ab20131db30fa6b1ec5ae618
+        sha256: 9b295ebd82b674aca499e58c28758ec90c89ae75b96c74b71ff754c7fe95edba
         dest: app
         strip-components: 0
         only-arches:
