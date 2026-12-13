@@ -153,6 +153,16 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2026.3.3" date="2026-12-12">
+      <description>
+        <ul>
+          <li>More features for products, invoices and document layout</li>
+          <li xml:lang="de">Mehr Funktionen für Produkte, Rechnungen und Dokumentlayout</li>
+          <li>Bug fixes.</li>
+          <li xml:lang="de">Fehlerbehebungen.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.3.2" date="2026-12-09">
       <description>
         <ul>
