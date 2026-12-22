@@ -43,15 +43,15 @@ modules:
       - cp -a app/licenses /app/share/licenses/de.billance.billance/third-party
     sources:
       - type: archive
-        url: https://billance.de/downloads/flatpak/2026.3.3/Billance-2026.3.3-linux-x86_64-flatpak.tar.gz
-        sha256: a83f1f53901969308e8675cbad72ba263324c11bb199aec1f74a37b31123262f
+        url: https://billance.de/downloads/flatpak/2026.3.4/Billance-2026.3.4-linux-x86_64-flatpak.tar.gz
+        sha256: 86aeb656ef8aab2ed4f04a77ff969d545e5a8b60ae8a30bdfb489b0534ad2f59
         dest: app
         strip-components: 0
         only-arches:
           - x86_64
       - type: archive
-        url: https://billance.de/downloads/flatpak/2026.3.3/Billance-2026.3.3-linux-aarch64-flatpak.tar.gz
-        sha256: 9b295ebd82b674aca499e58c28758ec90c89ae75b96c74b71ff754c7fe95edba
+        url: https://billance.de/downloads/flatpak/2026.3.4/Billance-2026.3.4-linux-aarch64-flatpak.tar.gz
+        sha256: 65dc497f9914ab563b43f1dd41f4715ba9b04f31c81fcd5156c44160cd3af836
         dest: app
         strip-components: 0
         only-arches:
