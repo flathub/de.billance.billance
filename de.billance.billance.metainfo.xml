@@ -153,6 +153,38 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2026.3.4" date="2026-12-22">
+      <description>
+        <p>Highlights:</p>
+        <p xml:lang="de">Highlights:</p>
+        <ul>
+          <li>Cash-basis income statement (EÜR) with asset register and export as PDF or CSV</li>
+          <li xml:lang="de">Einnahmen-Überschuss-Rechnung (EÜR) mit Anlagenverzeichnis und Export als PDF oder CSV</li>
+          <li>Pro forma invoices as a separate document type</li>
+          <li xml:lang="de">Proformarechnungen als eigener Dokumenttyp</li>
+          <li>Euro conversion for invoices, receipts and payments in foreign currencies</li>
+          <li xml:lang="de">Euro-Umrechnung für Rechnungen, Belege und Zahlungen in Fremdwährung</li>
+          <li>Record and bill expenses and travel costs per project</li>
+          <li xml:lang="de">Auslagen und Reisekosten je Projekt erfassen und abrechnen</li>
+          <li>Improvements to Billance AI</li>
+          <li xml:lang="de">Verbesserungen an Billance AI</li>
+        </ul>
+        <p>Further improvements:</p>
+        <p xml:lang="de">Weitere Verbesserungen:</p>
+        <ul>
+          <li>Pass-through items on invoices and receipts</li>
+          <li xml:lang="de">Durchlaufende Posten auf Rechnungen und Belegen</li>
+          <li>VAT on the margin for the margin scheme</li>
+          <li xml:lang="de">Umsatzsteuer auf die Marge bei der Differenzbesteuerung</li>
+          <li>Monthly table for time tracking</li>
+          <li xml:lang="de">Monatstabelle für die Zeiterfassung</li>
+          <li>Increased contrast as an accessibility option</li>
+          <li xml:lang="de">Höherer Kontrast als Bedienungshilfe</li>
+          <li>Bug fixes</li>
+          <li xml:lang="de">Fehlerbehebungen</li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.3.3" date="2026-12-12">
       <description>
         <ul>
